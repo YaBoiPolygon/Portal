@@ -833,3 +833,10 @@ body {
     transition: none !important;
   }
 }
+
+/* status badges */
+.card-status{font-size:.7rem;font-weight:600;padding:.2rem .55rem;border-radius:999px;margin-left:auto;white-space:nowrap;letter-spacing:.02em}
+.card-status--done{background:rgba(16,185,129,.15);color:#34d399;border:1px solid rgba(52,211,153,.35)}
+.card-status--wip{background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(251,191,36,.35)}
+.card-status--off{background:rgba(148,163,184,.12);color:#94a3b8;border:1px solid rgba(148,163,184,.3)}
+.hub-card--offline{pointer-events:none;opacity:.5;filter:grayscale(.6)}
